@@ -8,6 +8,9 @@ The system allows students to submit grievances related to hostel facilities, el
 
 An AI model analyses the complaint and predicts its category. The administrator can review the complaint, accept or reject it, and update its status. Students can track their complaint progress using a unique complaint ID.
 
+Project Link
+https://www.kaggle.com/code/fardeen007/ai-based-grievance-redressal-system
+
 Problem Statement
 
 In many colleges and hostels, students face difficulties reporting problems and receiving timely updates about their complaints. Traditional complaint management methods may involve manual records, delayed communication, and a lack of transparency.
